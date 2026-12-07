@@ -1,0 +1,20 @@
+{
+  "name": "postal_codes_tools",
+  "package": "postal-codes-tools",
+  "version": "1.0.0",
+  "title": "مكتبة postal_codes_tools — مكتبة postal_codes_tools للغة APL للغة APL",
+  "description": "مكتبة postal_codes_tools للغة APL. كلمات عربية للغة APL تلف حزمة postal_codes_tools.",
+  "entry": "postal_codes_tools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "postal-codes-tools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "postal_codes_tools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-postal_codes_tools"
+}
