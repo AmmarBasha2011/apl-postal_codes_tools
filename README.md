@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة postal_codes_tools للغة APL
 
 مكتبة postal_codes_tools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `postal_codes_tools`.
